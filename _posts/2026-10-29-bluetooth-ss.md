@@ -117,7 +117,7 @@ _New power supply with soldered wires, with the prongs folded._
 _Ditto, with the prongs unfolded._
 
 ![FM daughterboard backs](/assets/img/post_imgs/ss_bl_mod/ss_radio_board_back.jpg)
-_The back of the FM decoder daughterboard.__
+_The back of the FM decoder daughterboard._
 
 ![FM daughterboard front](/assets/img/post_imgs/ss_bl_mod/ss_radio_board_front.jpg)
 _The front of the FM decoder daughterboard._
